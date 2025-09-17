@@ -7,7 +7,6 @@ import StockDetail from '@/views/Stock/StockDetail.vue'
 import Stocks from '@/views/Stock/Stocks.vue'
 import Teachers from '@/views/Teachers.vue'
 import Users from '@/views/Users.vue'
-import Chatting from '@/views/Chatting.vue'
 import ProfileView from '../views/Profile.vue';
 
 import { createRouter, createWebHistory } from 'vue-router'
@@ -40,7 +39,6 @@ const router = createRouter({
         { path: 'stocks', component: Stocks, beforeEnter: checkAuth },
         { path: 'stocks/:id', component: StockDetail, beforeEnter: checkAuth },
         { path: 'courses', component: Courses, beforeEnter: checkAuth },
-        { path: 'chatting', component: Chatting, beforeEnter: checkAuth },
         { path: 'profile', component: ProfileView, beforeEnter: checkAuth }
       ]
     }
